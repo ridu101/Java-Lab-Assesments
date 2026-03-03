@@ -58,7 +58,7 @@ class PremierLeaguePlayer extends FootballPlayer {
 }
 
 // Main class
-public class Main {
+public class Football {
     public static void main(String[] args) {
 
         // Creating objects
